@@ -1,0 +1,16 @@
+{
+  "incomes": [
+    {
+      "amount": 10000.0,
+      "source": "Salaire"
+    }
+  ],
+  "expenses": [
+    {
+      "category": "Food",
+      "amount": 1000.0,
+      "description": "manger"
+    }
+  ],
+  "budgets": {}
+}
